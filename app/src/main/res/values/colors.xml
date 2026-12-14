@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS 17/18 Light Mode Keyboard Palette -->
+    <color name="keyboard_bg">#D1D3D9</color>
+    <color name="key_bg">#FFFFFF</color>
+    <color name="key_bg_pressed">#E5E7EB</color>
+    <color name="key_special_bg">#ACB3BF</color>
+    <color name="key_special_bg_pressed">#959CA8</color>
+    <color name="key_shift_active_bg">#FFFFFF</color>
+    <color name="key_text">#000000</color>
+    <color name="key_special_text">#000000</color>
+    <color name="key_shift_active_text">#000000</color>
+    <color name="key_shadow">#898A8D</color>
+
+    <!-- Key Preview Popup -->
+    <color name="key_popup_bg">#FFFFFF</color>
+    <color name="key_popup_border">#C7C7CC</color>
+    <color name="key_popup_text">#000000</color>
+
+    <!-- MainActivity -->
+    <color name="primary_blue">#007AFF</color>
+    <color name="surface_bg">#F5F6FA</color>
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#636366</color>
+    <color name="input_bg">#FFFFFF</color>
+    <color name="input_border">#D1D1D6</color>
+</resources>
